@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Workspace · Case studies by Deva Anandhan</title>
+<meta name="description" content="Case study by Deva Anandhan: checking a clickable prototype of an AI-agent workspace against the research report behind it, screen by screen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="mark" href="../#/cat:casestudy">DEVAFLIX</a>
+    <nav class="nav-links"><a href="index.html">All</a><a href="prospector.html">Prospector</a><a href="claude-workspace.html" aria-current="page">Claude Workspace</a></nav>
+    <span class="sp"></span>
+    <span class="by">By Deva Anandhan</span>
+    <a class="b b-dark" href="https://deva-anandhan.github.io/claude-workspace-concept/app/" target="_blank" rel="noopener">Try the prototype <span aria-hidden="true">↗</span></a>
+  </div>
+  <nav class="subnav"><a href="index.html">All</a><a href="prospector.html">Prospector</a><a href="claude-workspace.html" aria-current="page">Claude Workspace</a></nav>
+</header>
+
+<div class="frame">
+  <span class="plus tl"></span><span class="plus tr"></span>
+
+  <section class="hero page">
+    <div class="kicker"><i>Case study</i> Product concept · Nov 2026</div>
+    <h1>From report to prototype: the Claude Workspace concept</h1>
+    <p class="sub">I wrote a research report on where knowledge work is heading as AI agents take it over, then built a clickable prototype of that workspace. This case study checks the prototype against the report, screen by screen: what it already shows and where it still falls short.</p>
+    <div class="cta"><a class="b b-dark" href="https://deva-anandhan.github.io/claude-workspace-concept/app/" target="_blank" rel="noopener">Try the prototype <span aria-hidden="true">↗</span></a><a class="b b-light" href="https://deva-anandhan.github.io/claude-workspace-concept/" target="_blank" rel="noopener">Film and essay <span aria-hidden="true">↗</span></a></div>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>Ideas from the report</span></div>
+      <div class="stat"><b>9</b><span>Already have a working screen</span></div>
+      <div class="stat"><b>1</b><span>Partly built</span></div>
+      <div class="stat"><b>2</b><span>Still ahead: live agents and measured gains</span></div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2>The starting point</h2>
+    <p>The report, <i>The Agentic Workspace</i>, argues that most of a knowledge worker's day goes to work about work, and that agents can take that coordination off people, but only if the workspace controls what they do. Claude Workspace is my prototype of that idea. Each section below takes one idea from the report, shows the screen that brings it to life, and says what the screen proves and what it doesn't.</p>
+  </section>
+
+  <section class="plain">
+    <h2>One workspace instead of many apps</h2>
+    <p><b>From the report:</b> knowledge workers spend about 58% of their day on work about work and switch apps about 1,200 times a day. An agentic workspace replaces the trips between tools with one place to ask.</p>
+    <p><b>In the prototype:</b> the home screen opens on a single question: "Ask for anything. A bot will pick it up." Four modes (Chat, Mail, Bots and Browser) sit in one bar at the top, with settings behind the account menu. Under the composer, three counters show what is waiting for you, how many bots are working and how many requests finished today.</p>
+    <div class="trio">
+      <div><span class="lbl">What it shows</span><p>The person starts from an outcome, not from an app.</p></div>
+      <div><span class="lbl">Not yet</span><p>The other tools a company uses (CRM, billing, code) appear only through the bots' work, not as live connections.</p></div>
+    </div>
+  </section>
+  <section class="plain">
+    <h2>Ask once, approve what matters</h2>
+    <p><b>From the report:</b> in a traditional workspace, fixing a contract takes one to two days, mostly spent waiting in queues. In an agentic workspace it takes about six minutes, and the person makes one decision.</p>
+    <p><b>In the prototype:</b> a sales rep asks the RevOps bot to fix a contract with the wrong pricing tier. The thread shows each step the bot took: signing in with its own identity, using two keys from the vault without seeing them, and opening the deal in its browser. Then it stops, because the fix needs a 12% discount and policy allows 10%. One click on Approve finishes the work.</p>
+    <p>Everything waiting for a person also collects under the bell in the top bar, where it can be approved or declined in place, from any screen.</p>
+    <div class="trio">
+      <div><span class="lbl">What it shows</span><p>The person's role shrinks to the decisions that cross a limit.</p></div>
+      <div><span class="lbl">Not yet</span><p>The timing is scripted; the six minutes is the report's illustration, not a measured run.</p></div>
+    </div>
+  </section>
+  <section class="plain">
+    <h2>Coordination taken off people</h2>
+    <p><b>From the report:</b> most of the working day goes to communicating about work: 60% of Microsoft 365 time is email, chat and meetings, and a quarter of working time is spent searching for answers.</p>
+    <p><b>In the prototype:</b> mail arrives already sorted into Needs you, Handled by bots and For your information. A renewal thread from a vendor already has a reply drafted by the Procurement bot, with Send, Edit and "Let the bot negotiate within limits". Invoices are matched and filed, and meeting changes are applied to calendars, without a person touching them.</p>
+    <div class="trio">
+      <div><span class="lbl">What it shows</span><p>The inbox becomes a work queue that bots clear, leaving people the few messages that need judgment.</p></div>
+      
+    </div>
+  </section>
+  <section class="plain">
+    <h2>Control is the product</h2>
+    <p><b>From the report:</b> agents still fail many long tasks and can be tricked by what they read, so the workspace is only usable if it controls identity, secrets, money and approvals, and records everything.</p>
+    <p><b>In the prototype:</b> each of those has its own screen in Settings.</p>
+    <div class="cs-table three">
+      <table>
+        <thead><tr><th>Control the report calls for</th><th>Screen</th><th>What the screen does</th></tr></thead>
+        <tbody>
+          <tr><td>An identity per agent, with scoped permissions</td><td>Identity and access</td><td>Lists every bot's identity, role and owner; apps signed in with Claude; a consent request that names what an app may and may not do</td></tr>
+          <tr><td>Secrets the model never reads</td><td>Vault</td><td>Shows which bot may use each login or key, when it was last used, and which keys are due for rotation</td></tr>
+          <tr><td>Spending inside limits</td><td>Wallet and billing</td><td>Holds the balance, monthly budget, per-purchase and renewal limits, virtual cards issued to bots, and every transaction with who allowed it</td></tr>
+          <tr><td>Rules for when to stop and ask</td><td>Policies and limits</td><td>States each rule in plain words, such as "RevOps bot may give discounts up to 10%. Above that it asks the RevOps manager."</td></tr>
+          <tr><td>A record of every step</td><td>Audit log</td><td>Lists every action by bot and by layer (sign-in, vault, browser, pay, mail), and marks the ones that needed approval</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="trio">
+      <div><span class="lbl">What it shows</span><p>Control is visible and editable by the people who own it, not buried in admin consoles.</p></div>
+      <div><span class="lbl">Not yet</span><p>The protections are designed but not enforced against real systems.</p></div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2>Agents that act</h2>
+    <p><b>From the report:</b> agents need to work across the tools a company already uses, including websites with no API, and people need to see and stop what they do.</p>
+    <p><b>In the prototype:</b> each bot is a persistent session, laid out like Claude Code. Its transcript shows tool steps and code changes, a task list tracks progress, and a permission prompt asks before anything touches a live system. A setup panel records the bot's instructions, owner, access, spending limit and schedule.</p>
+    <p><b>In the browser:</b> bots browse in their own tabs, kept apart from yours. A bar names which bot is browsing and as which identity, and Take over hands control to the person at any moment. Sign-in fills from the vault, and checkout goes through the wallet's limits.</p>
+    <div class="trio">
+      <div><span class="lbl">What it shows</span><p>Agent work is watchable and interruptible, which is what the report's reliability limits require.</p></div>
+      
+    </div>
+  </section>
+  <section class="plain">
+    <h2>An organization made of agents</h2>
+    <p><b>From the report:</b> the furthest form of the workspace is a whole organization of agents, with a head agent, managers, team leads and workers under one person, goals and budgets flowing down, and results flowing up.</p>
+    <p><b>In the prototype, partly:</b> bots are already grouped by department (Revenue operations, Finance, People and IT, Product and engineering), each with a human owner. The product team already works as a small chain: a Planner bot writes the spec, a Builder bot implements it, and a QA bot tests it before release.</p>
+    <p><b>What is missing:</b></p>
+    <ul class="missing">
+      <li><b>A head agent</b> that turns one goal into a plan across departments.</li>
+      <li><b>Manager and lead layers</b> that assign work to other bots and review it before passing it up.</li>
+      <li><b>An org-chart view</b> of who reports to whom, with budgets that shrink at each level down.</li>
+      <li><b>Escalation paths</b> from worker to lead to manager to person, visible in one place.</li>
+    </ul>
+    <p>This is the clearest next step for the prototype, because it is the idea in the report with the most upside and the least shown so far.</p>
+  </section>
+
+  <section class="plain">
+    <h2>Coverage scorecard</h2>
+    <p>The prototype covers the experience end to end. What separates it from the report's future is live agents, real connections and measurement.</p>
+    <div class="cs-table three">
+      <table>
+        <thead><tr><th>Area</th><th>Status</th><th>What would make it real</th></tr></thead>
+        <tbody>
+          <tr><td>One workspace, four modes</td><td><span class="st ok">Built</span></td><td>Live connectors to the company's existing tools</td></tr>
+          <tr><td>Ask once, approve what matters</td><td><span class="st ok">Built</span></td><td>Real agents running the requests, with timings recorded</td></tr>
+          <tr><td>Mail as a work queue</td><td><span class="st ok">Built</span></td><td>Connection to a real mailbox and its rules</td></tr>
+          <tr><td>Identity per agent</td><td><span class="st ok">Built</span></td><td>Agent sign-in through an identity standard such as OAuth for agents</td></tr>
+          <tr><td>Vault</td><td><span class="st ok">Built</span></td><td>A credential broker that injects secrets at the moment of use</td></tr>
+          <tr><td>Browser for agents</td><td><span class="st ok">Built</span></td><td>A sandboxed browser that agents actually drive</td></tr>
+          <tr><td>Wallet and limits</td><td><span class="st ok">Built</span></td><td>A licensed payment partner and issued virtual cards</td></tr>
+          <tr><td>Policies and audit log</td><td><span class="st ok">Built</span></td><td>Enforcement in the systems agents touch, not only on screen</td></tr>
+          <tr><td>Bot teams</td><td><span class="st ok">Built</span></td><td>Persistent agents with memory and schedules</td></tr>
+          <tr><td>Organization of agents</td><td><span class="st part">Partly built</span></td><td>A head agent, manager and lead layers, and an org-chart view</td></tr>
+          <tr><td>Measured productivity</td><td><span class="st no">Not yet built</span></td><td>Dashboards comparing time to done before and after</td></tr>
+          <tr><td>Agents doing real work</td><td><span class="st no">Not yet built</span></td><td>Moving from scripted responses to live models behind each bot</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2>What comes next</h2>
+    <p>The report argues that the workspace's value comes from removing coordination, and that control is what makes it safe. The prototype already makes both visible. Three steps would close most of the remaining gap.</p>
+    <div class="g4 g3">
+      <div><span class="n">01</span><h3>Build the agent organization view</h3><p>A head agent, manager and lead layers, an org chart, and budgets that shrink at each level down.</p></div>
+      <div><span class="n">02</span><h3>Add a results view</h3><p>Time from request to done, approvals per week, and spend against budget, so the productivity claims can be shown rather than asserted.</p></div>
+      <div><span class="n">03</span><h3>Connect one real workflow</h3><p>A single request handled end to end by a live agent with real sign-in, vault and approval, to test the design against reality.</p></div>
+    </div>
+    <div class="cta" style="justify-content:flex-start;margin-top:28px">
+      <a class="b b-dark" href="https://deva-anandhan.github.io/claude-workspace-concept/app/" target="_blank" rel="noopener">Try the prototype <span aria-hidden="true">↗</span></a>
+      <a class="b b-light" href="https://deva-anandhan.github.io/claude-workspace-concept/" target="_blank" rel="noopener">Film and essay <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <span class="plus bl"></span><span class="plus br"></span>
+</div>
+
+<footer>
+  <span>Claude Workspace is an independent concept by Deva Anandhan. It is not an Anthropic product.</span>
+  <span>Agent responses in the prototype are scripted.</span>
+</footer>
+<script src="site.js?v=1"></script>
+</body>
+</html>

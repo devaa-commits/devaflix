@@ -124,7 +124,8 @@
     reputation: "linear-gradient(135deg,#370617 0%,#9d0208 50%,#f48c06 100%)",
     tooling: "linear-gradient(135deg,#0b0b1e 0%,#1f2a5a 50%,#e94560 130%)",
     lab: "linear-gradient(135deg,#10002b 0%,#3c096c 50%,#ff9e00 140%)",
-    workforce: "linear-gradient(135deg,#001219 0%,#005f73 50%,#0a9396 100%)"
+    workforce: "linear-gradient(135deg,#001219 0%,#005f73 50%,#0a9396 100%)",
+    casestudy: "linear-gradient(135deg,#1a0b00 0%,#7f1d1d 50%,#e50914 120%)"
   };
   const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const cat = p => D.categories.find(c => c.id === p.category) || D.categories[0];
@@ -289,6 +290,7 @@
 
   // ---------- Views ----------
   const CAT_DESC = {
+    casestudy: "Problems I researched, built a working answer to and stress-tested, written up in full.",
     routing: "The engine every inbound lead runs through, and the programs that feed it.",
     ai: "Agents, copilots and LLM pipelines built for GTM and support teams.",
     workforce: "The AI employees inside Vendasta and Broadly automations, each scored hourly against its own rubric.",
@@ -301,7 +303,7 @@
   const MAIN_NAV = [
     { id: "all", label: "Home" }, { id: "unit:Vendasta", label: "Vendasta", opt: true }, { id: "unit:Broadly", label: "Broadly", opt: true },
     { id: "cat:routing", label: "Lead Routing", opt: true }, { id: "cat:workforce", label: "AI Workforce", opt: true },
-    { ledger: true, label: "Impact" }, { id: "funnel", label: "Funnel" }
+    { id: "cat:casestudy", label: "Case Studies" }, { ledger: true, label: "Impact" }, { id: "funnel", label: "Funnel" }
   ];
   let current = "all";
   const filterBy = id => {
@@ -521,7 +523,8 @@
       <div class="m-body">
         ${crumbs([{ label: "Home", go: "all" }, { label: cat(p).name, go: `cat:${p.category}` }, { label: p.title }])}
         <div class="m-actions">
-          <button class="btn btn--play" data-jump="${eps.length ? "eps" : "story"}">${ICON.play}${eps.length ? "Play Episodes" : "Read the Story"}</button>
+          ${p.caseStudy ? `<a class="btn btn--play" href="${esc(p.caseStudy)}">${ICON.play}Read the Case Study</a>${p.live ? `<a class="btn btn--info" href="${esc(p.live)}" target="_blank" rel="noopener">Open the Live Build ↗</a>` : ""}`
+            : `<button class="btn btn--play" data-jump="${eps.length ? "eps" : "story"}">${ICON.play}${eps.length ? "Play Episodes" : "Read the Story"}</button>`}
         </div>
         <div class="m-meta">${gain ? `<span class="gain">${esc(gain)}</span>` : ""}<span>${esc(p.year || "")}</span><span class="pill">${esc(p.unit || "GTM")}</span><span class="pill">${esc(p.status)}</span></div>
         <p class="m-lead" id="mTitle">${esc(p.logline)}</p>

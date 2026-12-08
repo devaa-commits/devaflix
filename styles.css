@@ -109,6 +109,7 @@ p { text-wrap: pretty; }
 .hero__stats .is-hot b { color: var(--green); }
 .hero__actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .btn { display: inline-flex; align-items: center; gap: 10px; padding: 10px 26px 10px 20px; min-height: 44px; border-radius: 4px; font-weight: 700; font-size: clamp(15px, 1.25vw, 18px); transition: background .15s ease, transform .16s var(--ease); }
+a.btn { text-decoration: none; }
 .btn svg { width: 24px; height: 24px; fill: currentColor; }
 .btn--play { background: #fff; color: #000; }
 .btn--info { background: rgba(109,109,110,.7); color: #fff; }

@@ -1,5 +1,5 @@
 // DEVAFLIX content. Edit this file to add, reorder or update titles.
-// category: ai | routing | hygiene | reputation | tooling | lab
+// category: casestudy | ai | routing | hygiene | reputation | tooling | lab
 // status: "Live" | "In progress" | "Prototype"
 // top: 1-10 puts it in the Top 10 row; featured: true puts it in the hero rotation.
 window.PORTFOLIO = {
@@ -17,6 +17,7 @@ window.PORTFOLIO = {
   ],
 
   categories: [
+    { id: "casestudy", look: "casestudy", name: "Case Studies", short: "Case Studies", row: "Case Studies", early: true, sub: "a problem, researched, built and stress-tested" },
     { id: "routing", look: "routing", name: "Lead Routing & Pipeline", short: "Lead Routing", row: "Lead Routing & Pipeline", early: true, sub: "the engine every inbound lead runs through" },
     { id: "ai", look: "ai", name: "AI Agents & LLM", short: "AI Agents", row: "AI Agents & AI Employees" },
     { id: "workforce", look: "workforce", name: "AI Workforce", short: "AI Workforce", row: "AI Workforce: The Cast", early: true, sub: "12 AI employees, scored hourly against their own rubrics" },
@@ -91,6 +92,44 @@ window.PORTFOLIO = {
   },
 
   projects: [
+    {
+      id: "prospector", title: "Prospector", category: "casestudy", unit: "Independent", status: "Concept", year: "2026",
+      caseStudy: "case-studies/prospector.html", live: "https://deva-anandhan.github.io/prospector/",
+      logline: "From one interview conversation to a researched, working concept in two days: find, score and pitch data suppliers the same morning an AI lab posts a request.",
+      problem: "An AI data marketplace's GTM team needed a lightweight way to source, qualify and pitch suppliers whenever an AI lab posts a request (an RFP) or demand builds in a category. Every request has its own criteria, and checking vendor data can take weeks.",
+      how: "I read the marketplace's public docs first, then designed six steps: read the request, find supply, score suppliers, draft outreach, check the data and stay in touch. Code and AI handle the wide top of the funnel; a person approves every message and makes every call. I built it as a five-page site with a working walkthrough, scoring model, dashboard and 8-week rollout, then ran five independent reviews and fixed about 28 issues.",
+      stack: ["HTML", "CSS", "JavaScript", "Claude Code", "GitHub Pages"],
+      impact: [
+        { v: "2 days", l: "from the call to a live site" },
+        { v: "6 steps", l: "from AI lab request to a warm supplier list" },
+        { v: "3", l: "working sample requests" },
+        { v: "~28", l: "issues found and fixed in review" }
+      ],
+      episodes: [
+        { t: "Research First", d: "Read the marketplace's public docs, open opportunities and launch posts so the concept plugs into the real process." },
+        { t: "The Build", d: "Walkthrough, scoring, dashboard and rollout pages, with every interactive part working on sample data." },
+        { t: "Stress Test", d: "Five reviews: fit to the brief, facts, process benchmark, code and maths, and copy. The best fixes changed the design." }
+      ]
+    },
+    {
+      id: "claude-workspace", title: "Claude Workspace", category: "casestudy", unit: "Independent", status: "Concept", year: "2026",
+      caseStudy: "case-studies/claude-workspace.html", live: "https://deva-anandhan.github.io/claude-workspace-concept/app/",
+      logline: "A research report on where knowledge work is heading, turned into a clickable prototype of a workspace where AI agents do the work about work.",
+      problem: "Knowledge workers spend about 58% of their day on work about work. Agents can take that coordination off people, but only if the workspace controls what they do: identity, secrets, money and approvals.",
+      how: "I wrote the report, then built a prototype with four modes (Chat, Mail, Bots and Browser) and a Settings area for identity, vault, wallet, policies and an audit log. The case study checks the prototype against the report screen by screen: what it already shows and where it still falls short.",
+      stack: ["HTML", "CSS", "JavaScript", "Claude", "GitHub Pages"],
+      impact: [
+        { v: "12", l: "ideas from the report" },
+        { v: "9", l: "already have a working screen" },
+        { v: "1", l: "partly built" },
+        { v: "2", l: "still ahead: live agents and measured gains" }
+      ],
+      episodes: [
+        { t: "The Report", d: "The Agentic Workspace: how work changes when AI does it, and what makes it safe." },
+        { t: "The Prototype", d: "Ask once, approve what matters: a contract fix that stops at a 12% discount and waits for one click." },
+        { t: "The Scorecard", d: "Nine ideas built, one partly built, two ahead, and three steps to close the gap." }
+      ]
+    },
     {
       id: "lead-routing-engine", title: "Lead Routing Engine", top: 1, featured: true,
       category: "routing", unit: "Vendasta + Broadly", status: "Live", year: "2026",

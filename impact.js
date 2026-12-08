@@ -9,6 +9,8 @@ window.IMPACT = {
   fteHours: 1800,
 
   projects: {
+    "prospector": { scene: "funnel" },
+    "claude-workspace": { scene: "robot", glyph: "chat" },
     "lead-routing-engine": {
       scene: "router", ai: 5,
       tat: { before: "Hours in a manual triage queue", after: "~3 min (2-min hold + 36s AI tiering)" },
